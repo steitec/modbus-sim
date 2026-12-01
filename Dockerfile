@@ -9,7 +9,7 @@
 #   docker run --rm -p 5020:5020 -p 127.0.0.1:5021:5021 ghcr.io/steitec/modbus-sim
 #   docker run --rm -p 502:5020 ghcr.io/steitec/modbus-sim
 #   docker run --rm -p 5020:5020 -v ./bench.yaml:/bench/bench.yaml ghcr.io/steitec/modbus-sim
-FROM python:3.13-slim
+FROM python:3.15-slim
 LABEL org.opencontainers.image.source=https://github.com/steitec/modbus-sim \
       org.opencontainers.image.description="Simulated Modbus devices with behaviour and fault injection over Modbus TCP" \
       org.opencontainers.image.licenses=MIT
